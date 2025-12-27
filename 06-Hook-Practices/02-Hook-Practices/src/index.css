@@ -1,0 +1,14 @@
+h2{
+  font-size: 55px;
+  color:red;
+  margin: 28px;
+}
+button{
+  font-size: 40px;
+  margin: 12px;
+  color:white;
+  background-color: green;
+  border-radius: 12px;
+  padding: 8px;
+  margin-left: 82px;
+}
